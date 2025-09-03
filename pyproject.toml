@@ -1,9 +1,10 @@
 [project]
-name = "hackathon-water-scarcity"
+name = "data_challenge_mines2025"
 version = "0.1.0"
-description = "Hackathon Water Scarcity : Phase 1"
+description = "Hackathon Mines 2025 : Water Scarcity"
 authors = [
-    {name = "David",email = "dmedernach@quantmetry.com"}
+    {name = "David",email = "dmedernach@quantmetry.com"},
+    {name = "Mickael",email = "mickael.hayne@capgemini.com"}
 ]
 license = {text = "MIT"}
 readme = "README.md"
@@ -39,10 +40,14 @@ dependencies = [
     "papermill (==2.6.0)",
     "ipywidgets (==8.1.5)",
     "interpret (==0.6.9)",
-    "tabulate (==0.9.0)"
+    "tabulate (==0.9.0)",
+    "codecarbon (>=3.0.4,<4.0.0)"
 ]
 
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
 build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
